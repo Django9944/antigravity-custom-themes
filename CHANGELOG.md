@@ -2,6 +2,13 @@
 
 All notable changes to **Antigravity Custom Themes** are documented in this file.
 
+## [v2.4.6] - 2026-12-09
+
+### ✨ 宿主升级自动同步与兼容验证 (Automated Host Sync)
+- **宿主版本兼容认证**：云端自动提取官方 Antigravity `2.39.0` (`2.39.0-6460267027103744`) 真实 `app.asar` 完成注入、分块哈希与字节级剥离回归验证（命中锚点：`void loadHubWindowUrl(win, url, { skipBootstrapMint });`）。
+
+---
+
 ## [v2.4.5] - 2026-12-04
 
 ### ✨ 宿主升级自动同步与兼容验证 (Automated Host Sync)
